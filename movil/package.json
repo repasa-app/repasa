@@ -21,6 +21,6 @@
     "repasa-ia-local": "file:plugins/ia-local"
   },
   "devDependencies": {
-    "@capacitor/cli": "7.6.10"
+    "@capacitor/cli": "9.2.0"
   }
 }
