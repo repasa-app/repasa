@@ -13,9 +13,10 @@
    }
   },
   "ia": {
-   "version": "0.6.3",
+   "version": "0.8.1",
    "archivos": {
-    "bin/ia.py": "36d6df8fb3097e149e15174406e7d8fd82a4a4c9cac4b2ba8b2505ecb4dcdfef"
+    "bin/ia.py": "519ff39d336e358abc696cd500435f4c00a9aac27186d362c98dcfaf597375ee",
+    "escritorio/src/pieza/ia.rs": "369ffaa6ec3df71752ce4d478224486200d181a679a8bed9e2231c7162bbcd43"
    },
    "ficha": {
     "requiere": [
@@ -23,37 +24,6 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "acciones": {
-    "probarIA": {
-     "script": "ia.py",
-     "args": [
-      "probar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "ia": {
-       "tipo": "enum",
-       "valores": [
-        "claude",
-        "codex",
-        "gemini"
-       ]
-      }
-     },
-     "responde": "iaProbada",
-     "limite": 150
-    },
-    "listaIA": {
-     "script": "ia.py",
-     "args": [
-      "lista"
-     ],
-     "entrada": null,
-     "datos": {},
-     "responde": "iaLista",
-     "limite": 30
-    }
    }
   },
   "i18n": {
@@ -117,9 +87,10 @@
    }
   },
   "actualizaciones": {
-   "version": "0.4.0",
+   "version": "0.5.2",
    "archivos": {
-    "escritorio/src/pieza/actualizaciones.rs": "f75ebd8ebdfd8fda468cf8c613ea3509784e3cb3a5fe66c8be60ab32cf5f866f"
+    "app/Sources/PiezaActualizaciones/Actualizaciones.swift": "ab8c92a4ce314a388cbc0975f7b25d4fb4a8ad6fdbca6da60e3bcb0a4426e144",
+    "escritorio/src/pieza/actualizaciones.rs": "e241b86c0f678c0f7cd1fd21dcf290a45f46506ac75c000e5f8b6c75b6d8116c"
    },
    "ficha": {
     "requiere": [],
@@ -207,7 +178,7 @@
    ]
   },
   "empaquetado": {
-   "version": "0.2.0",
+   "version": "0.2.2",
    "archivos": {
     "herramientas/python.lock": "a038e911e34657048ee048b563506591fc62fdeaa08fb071926b54da57b75d42"
    },
@@ -217,13 +188,6 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "generados": {
-    ".github/workflows/publicar.yml": "9ce585d6e1936f77d3b7aaad157e3ecc74bba55f9c8a1ae49bc0ab2f6ce34a45",
-    "build.sh": "7c872ab596db250f63ccbf7f9f476e8af01a8e86cb1830119639d8d2511bbe8a",
-    "escritorio/herramientas/preparar.sh": "941bbd2be95a5bfcbd1119cd888f99a828fe1d581bd8ead0d4d6b66e03fe9da2",
-    "herramientas/empaquetar.sh": "7251f4f3c23b8ddeb04a191cd23973108574aa554ee4b246d32981b06b4ffa8c",
-    "instalar.sh": "566171dfb94abbe111c7a04f6fe65dfacce4b614aedc212f62a48658868083c5"
    }
   }
  }
